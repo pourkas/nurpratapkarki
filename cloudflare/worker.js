@@ -1,5 +1,5 @@
 /**
- * Zero-cost Cloudflare Worker reverse proxy for nurpratapkarki.com.np
+ * Zero-cost Cloudflare Worker reverse proxy for nurpratapkarki.com.np and astro.pourkas.org
  * Routes custom domain traffic on Cloudflare DNS to the Google Cloud Run origin.
  *
  * Set UPSTREAM_ORIGIN as a Worker environment variable (e.g. https://your-service.run.app).

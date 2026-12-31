@@ -67,6 +67,7 @@ ALLOWED_HOSTS = _env_list(
     [
         'nurpratapkarki.com.np',
         'www.nurpratapkarki.com.np',
+        'astro.pourkas.org',
         '.vercel.app',
         '.run.app',
         '.cloud.run',
@@ -80,6 +81,7 @@ CSRF_TRUSTED_ORIGINS = _env_list(
     [
         'https://nurpratapkarki.com.np',
         'https://www.nurpratapkarki.com.np',
+        'https://astro.pourkas.org',
         'https://*.vercel.app',
         'https://*.run.app',
         'https://*.cloud.run',
@@ -242,6 +244,7 @@ CORS_ALLOWED_ORIGINS = _env_list(
         'http://localhost:5173',
         'https://nurpratapkarki.com.np',
         'https://www.nurpratapkarki.com.np',
+        'https://astro.pourkas.org',
     ],
 )
 
